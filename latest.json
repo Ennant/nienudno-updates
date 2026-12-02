@@ -1,19 +1,17 @@
 {
     "schemaVersion":  1,
-    "releaseId":  "9.7-complete56b",
-    "version":  "9.7.0-complete.56",
-    "publishedUtc":  "2026-11-24T11:47:57Z",
+    "releaseId":  "9.7-complete57-c1",
+    "version":  "9.7.0-complete.57",
+    "publishedUtc":  "2026-12-02T01:00:47Z",
     "highlights":  [
-                       "GRAJ zawsze odpowiada: gdy gra jeszcze się włącza albo launcher kończy inną czynność, pod przyciskiem pojawia się krótkie wyjaśnienie.",
-                       "STOP działa także u ucznia, który dołączył do świata kolegi. Przycisk „WRÓĆ DO GRY” przenosi go z powrotem do okna Minecrafta.",
-                       "RESET MAPY: misja wraca do stanu z początku lekcji bez zamykania Minecrafta.",
-                       "„Zapisz” w misji: po włączeniu rozegrany świat trafia do Światów. Bez włączenia misja zawsze startuje od czystej kopii.",
-                       "Grafikę i tryb okna można zmieniać w trakcie gry. Otwarta gra przełącza się sama w ciągu sekundy.",
-                       "Czuwanie: Minecraft czeka w tle, więc po kliknięciu GRAJ misja otwiera się od razu.",
-                       "Płynniejsza gra na słabszych laptopach: równe 60 kl./s z pełnym Lux na T430s. Daleki teren w nowym świecie dorasta w tle.",
-                       "Laptopy z Debianem same pobierają aktualizacje w tle i nie przeszkadzają przy tym w grze. Cofnięcie do starszej wersji jest trwałe: laptop nie wraca sam do wydania, z którego go cofnięto.",
-                       "Gdy prowadzący zamknie swój świat, uczniowie, którzy do niego dołączyli, wracają do menu z komunikatem „Server closed” zamiast błędu gry.",
-                       "Skrzynie z mebli (cfm) nie mają już czarnych wierzchów.",
-                       "Nowe światy z poprawionymi tekstami w lekcjach A1.U3.L15, A1.U4.L20, A1.U6.L28, A2.U1.L5, A2.U2.L6, A2.U2.L7, A2.U2.L10 i Zapas 2."
-                   ]
+                       "Kopia świata grupy: w czasie gry w sieci laptop gospodarza co około minutę wysyła kopię świata do jednego lub dwóch laptopów z grupy. Gdy laptop, na którym jest świat grupy, odpadnie, panel czeka na niego minutę. Potem laptop z kopią przejmuje świat, razem z postacią poprzedniego gospodarza i programami żółwi ComputerCraft. Grupa nie zaczyna od nowa. Gdy kopii jeszcze nie ma, grupa dostaje świeży świat.",
+                       "Aktualizacje nie czekają już na całą klasę. Pobrana nowa wersja włącza się przy następnym uruchomieniu launchera, nigdy w trakcie gry. Nie trzeba jej zwalniać w panelu.",
+                       "Prosta nazwa wersji: launcher pokazuje „Windows 57” albo „Debian 57” w ustawieniach, na ekranie aktualizacji (także przy pobieraniu od kolegi) i w „Co nowego”.",
+                       "Płynne wejście do misji: lot przez portal po kliknięciu misji prawie się nie zacina. Na T430s z Debianem najdłuższe zatrzymanie obrazu przy wejściu spadło z kilku sekund do poniżej 0,1 sekundy. Zwykła gra działa tak płynnie jak dotąd.",
+                       "Launcher na Debianie dogania Windows: zmiana misji w trakcie gry, panel prowadzącego jak w Windows i okno, które mieści się na małym ekranie i na rzutniku."
+                   ],
+    "displayVersion":  {
+                           "windows":  "Windows 57",
+                           "debian":  "Debian 57"
+                       }
 }
