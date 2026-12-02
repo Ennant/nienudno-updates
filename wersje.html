@@ -15,9 +15,10 @@
 <h1>Wersje i lista zmian</h1>
 <p>Najnowsza wersja jest na górze. Laptopy aktualizują się przyciskiem „Aktualizuj” w launcherze, przez Wi-Fi od innego laptopa w klasie albo programem z <a href="index.html">strony pobierania</a>. Opisy starszych wersji zostawiamy w oryginalnym brzmieniu.</p>
 <section class="card">
-  <h2>Spis wersji (48)</h2>
+  <h2>Spis wersji (49)</h2>
   <ul class="toc">
-    <li><a href="#v-9.7-complete56b">9.7-complete56b</a> <span class="badge">najnowsza</span></li>
+    <li><a href="#v-9.7-complete57-c1">9.7-complete57-c1</a> <span class="badge">najnowsza</span></li>
+    <li><a href="#v-9.7-complete56b">9.7-complete56b</a></li>
     <li><a href="#v-9.7-complete55-linux-clean2b">9.7-complete55-linux-clean2b</a></li>
     <li><a href="#v-9.7-complete55">9.7-complete55</a></li>
     <li><a href="#v-9.7-complete54">9.7-complete54</a></li>
@@ -67,9 +68,100 @@
     <li><a href="#v-9.4.8-powers1">9.4.8-powers1</a></li>
   </ul>
 </section>
+<article class="card release" id="v-9.7-complete57-c1">
+<!-- source: releases/9.7-complete57-c1.md -->
+<h2>Nienudno 9.7.0-complete.57 <span class="badge">najnowsza</span></h2>
+<p>Data wydania: grudzień 2026. Do wspólnej gry w sieci wszystkie laptopy w klasie potrzebują .57.</p>
+<h3>Najważniejsze</h3>
+<ul>
+<li>Kopia świata grupy: w czasie gry w sieci laptop gospodarza co około minutę wysyła kopię świata do jednego lub dwóch laptopów z grupy. Gdy laptop, na którym jest świat grupy, odpadnie, panel czeka na niego minutę. Potem laptop z kopią przejmuje świat, razem z postacią poprzedniego gospodarza i programami żółwi ComputerCraft. Grupa nie zaczyna od nowa. Gdy kopii jeszcze nie ma, grupa dostaje świeży świat.</li>
+<li>Aktualizacje nie czekają już na całą klasę. Pobrana nowa wersja włącza się przy następnym uruchomieniu launchera, nigdy w trakcie gry. Nie trzeba jej zwalniać w panelu.</li>
+<li>Prosta nazwa wersji: launcher pokazuje „Windows 57” albo „Debian 57” w ustawieniach, na ekranie aktualizacji (także przy pobieraniu od kolegi) i w „Co nowego”.</li>
+<li>Płynne wejście do misji: lot przez portal po kliknięciu misji prawie się nie zacina. Na T430s z Debianem najdłuższe zatrzymanie obrazu przy wejściu spadło z kilku sekund do poniżej 0,1 sekundy. Zwykła gra działa tak płynnie jak dotąd.</li>
+<li>Launcher na Debianie dogania Windows: zmiana misji w trakcie gry, panel prowadzącego jak w Windows i okno, które mieści się na małym ekranie i na rzutniku.</li>
+</ul>
+<h3>Gra i lekcje</h3>
+<ul>
+<li>Gdy gospodarz świata kliknie „Zapisz i wyjdź”, uczniowie, którzy do niego dołączyli, od razu widzą „Server closed”. Nie czekają już około 30 sekund.</li>
+<li>Lekcje Pythona: przeniesienie postaci programem daleko w świecie działa. Gracz nie wypada już z gry.</li>
+<li>Lucky Block: nagrody bliżej oryginału. Pociski widać u wszystkich graczy, skrzynie mają łupy jak w oryginale, łuk jest mocniejszy, a blok szybciej rozbija się ręką.</li>
+<li>Tajne Akta: w paczce dla Windows i Debiana jest komplet 19 lekcji (227 stron), także A1.U1.L7 i A2.U2.L6.</li>
+<li>Kopia świata nie zapisuje się w chwili, gdy dziecko zapisuje program w komputerze ComputerCraft. Wtedy zostaje poprzednia kopia.</li>
+<li>Na Debianie:</li>
+<li>przy lekcji Pythona pod GRAJ jest przycisk „OTWÓRZ PYTHONA (IDLE)”. Otwiera zamknięte IDLE ponownie i ustawia grę z lewej, a IDLE z prawej strony ekranu, także przy rzutniku;</li>
+<li>misję można zmienić w trakcie gry bez zamykania Minecrafta. Gdy się nie da (na przykład w wolnej grze, lekcji Pythona albo świecie ze „Światów”), launcher uprzedza, że Minecraft uruchomi się od nowa. W grze w sieci launcher prosi najpierw o STOP;</li>
+<li>grupa wraca do swojego świata po awarii laptopa gospodarza i po restarcie z aktualizacji;</li>
+<li>misja grana samodzielnie, przerwana przez STOP, awarię albo aktualizację, przy następnym GRAJ pyta „Znaleziono przerwaną grę” (Wznów, Zacznij od nowa, Anuluj), jak w Windows;</li>
+<li>stare zapisy „Klasa LAN &lt;kod&gt;” z .56 trafiają do „Światów” i znikają z listy misji;</li>
+<li>w trakcie misji działają „Graj bez misji” (Minecraft uruchamia się wtedy od nowa), odświeżenie listy misji oraz wgrywanie, eksport i usuwanie w „Światach”. Otwarcie świata ze „Światów” wymaga najpierw zapisania i zamknięcia Minecrafta;</li>
+<li>gdy misja się nie uruchomi, pojawia się okno „Nie udało się uruchomić misji” z powodem i przyciskiem „Pomoc i naprawa”;</li>
+<li>gdy na laptopie działa już inny Minecraft, launcher pyta „Zamknij go i graj”. Obca gra zamyka się zwyczajnie, potem startuje kliknięta misja. Z obcym Minecraftem laptop nie dołącza do grupy;</li>
+<li>gdy gospodarz grupy zniknie, launcher zamyka grę i uruchamia Minecrafta w tle. Dołączenie do nowej grupy z panelu trwa wtedy kilka sekund;</li>
+<li>launcher pamięta skalę ekranu gry wybraną przez dziecko (na początek 3);</li>
+<li>w wąskim oknie launcher pokazuje przycisk „Opcje”, a w bardzo wąskim jedną kartę z „← Misje”. Okno zawsze mieści się na monitorze;</li>
+<li>misja ustawiona przez prowadzącego ma złoty podpis „Bieżąca lekcja”;</li>
+<li>klawisz M w launcherze przenosi do okna Minecrafta;</li>
+<li>przy niskiej liczbie klatek launcher proponuje oszczędną grafikę, a przy mniej niż 5 GB wolnego miejsca ostrzega.</li>
+</ul>
+<h3>Aktualizacje i porządek</h3>
+<ul>
+<li>Pobrana wersja czeka jako zwykła aktualizacja i włącza się przy następnym uruchomieniu launchera.</li>
+<li>Wersja wstrzymana wcześniej dla klasy sama zamienia się w zwykłą aktualizację, także bez internetu.</li>
+<li>Panel nie pokazuje już „Nowych modów” ani zwalniania wersji dla klasy.</li>
+<li>Na Windows polecenie aktualizacji z panelu nie przerywa już dziecku widocznej gry. Laptop odmawia i podaje powód.</li>
+<li>Na Debianie panel tylko rozdaje nową wersję. Laptop odpowiada, że włączy ją po zamknięciu launchera albo przy następnym uruchomieniu.</li>
+<li>Na Debianie przycisk „Aktualizuj” najpierw pobiera nową wersję od kolegi przez sieć klasy, a gdy to się nie uda, z internetu. Podpis wydania jest zawsze sprawdzany. Zadziała przy następnym wydaniu po .57.</li>
+<li>Na Debianie „Co nowego” pokazuje się raz na wydanie i nie zasłania launchera.</li>
+<li>Na laptopie z Debianem ze starszym programem aktualizującym (z 17 listopada) launcher nie zamyka się bez ponownego startu. Nowa wersja włącza się przy następnym kliknięciu skrótu.</li>
+<li>Paczki źródeł (licencje) zaktualizowane dla zmienionych modów.</li>
+</ul>
+<h3>Uwagi dla prowadzących</h3>
+<ul>
+<li>.57 zmienia mody 1.8.9. Laptop .56 nie dołączy do świata laptopa .57 i odwrotnie. Przy grupie z innej wersji pojawia się „Ten świat jest z innej wersji – zaktualizuj laptop”.</li>
+<li>Laptop ze starszą wersją nie pobierze nowej sam przy dołączaniu do grupy. Zaktualizujcie laptopy przed lekcją.</li>
+<li>Laptopy z .56 pobiorą .57 jeszcze według zasad .56 i mogą czekać na zwolnienie dla klasy. Panel .57 nie ma już tego przycisku. Zostawcie launchery otwarte bez gry: w teście na kopii laptopa z Debianem (.56, bez sieci klasy) nowa wersja włączyła się sama po około 16 minutach.</li>
+<li>Gdy laptop gospodarza wróci w ciągu minuty, grupa gra dalej w tym samym świecie. Gospodarz, który wróci później, dołącza jako gość. Przejęty świat może nie mieć ostatniej minuty gry.</li>
+<li>Kopia świata działa w grupach ustawionych z panelu, gdy laptop prowadzącego jest w sieci. Bez niego żaden laptop nie przejmie świata. Laptop z kopią potrzebuje około 2,5 GB wolnego miejsca, a świat większy niż 512 MB nie jest kopiowany.</li>
+<li>Ściąga do A2.U2.L6 A Little Bit of Wisdom! jest zgodna z konspektem z 28.10: program MOST z pętlą WHILE, dyski 5 i 6. Ściąga opisuje też guzik, który daje tryb kreatywny, diamenty i perły Endu.</li>
+<li>Panel prowadzącego na Debianie wygląda i działa jak w Windows:</li>
+<li>ekran PIN „PANEL DOWÓDCY”;</li>
+<li>serce w kaflu przełącza tryb przetrwania i kreatywny, a imię gracza zmienia się w samym kaflu;</li>
+<li>w menu kafla są „Zaktualizuj ten laptop” i „Teleportuj tu zaznaczonych”;</li>
+<li>⚙ ma sekcje „Sieć i laptopy”, „Lekcja”, „Losowe grupy” i „Panel”;</li>
+<li>pytania Tak/Nie, na przykład „Zakończ zajęcia”, czekają na odpowiedź;</li>
+<li>po rozdaniu aktualizacji lista „Stan laptopów” pokazuje wynik każdego laptopa.</li>
+<li>Ustawienia launchera na Debianie pokazują skrót do panelu (Ctrl+Shift+D), numer wydania i to, kiedy zmiana zacznie działać.</li>
+<li>Na Debianie przy starcie gry launcher ustawia głośność laptopa na 20%, jak w Windows. Wyciszenia nie zmienia.</li>
+<li>Debian: konto zajecia ma pełne prawa administratora bez hasła, także w terminalu. System nie pyta o hasło ani zgodę, więc dziecko może zmienić ustawienia systemu. Dostęp zdalny bez zmian, tylko dla administratora. Nazwa laptopa jest na tapecie w prawym górnym rogu.</li>
+</ul>
+<h3>Znane problemy</h3>
+<ul>
+<li>NIEPOTWIERDZONE: kopia świata grupy sprawdzona testami, a nie w prawdziwej grze. Nie sprawdzono przejęcia świata w klasie przez Wi-Fi, grupy z laptopami Debian i Windows razem ani prawdziwych programów ComputerCraft w kopii.</li>
+<li>NIEPOTWIERDZONE: komplet modów .57 sprawdzony w grze tylko na kopiach na laptopach z Debianem: gra w sieci dwóch laptopów (zwykła misja i Super Mario), Super Mario z Lucky Blockami i misja Lucky Block na T430s. Na Windows i w prawdziwej sieci Wi-Fi sali jeszcze nie. Przeciągania laptopów w panelu prowadzącego w tym teście nie sprawdzono.</li>
+<li>NIEPOTWIERDZONE: płynny portal zmierzono na wersji testowej, a nie na złożonej .57. Na T430s z Windows portalu nie mierzono.</li>
+<li>NIEPOTWIERDZONE: „Server closed” po „Zapisz i wyjdź” sprawdzono na jednym komputerze, a nie w prawdziwej sieci ani między Windows i Debianem.</li>
+<li>NIEPOTWIERDZONE: przeniesienie postaci programem w lekcjach Pythona sprawdzono w Windows, a nie na Debianie.</li>
+<li>NIEPOTWIERDZONE: nowe funkcje launchera i panelu na Debianie (zmiana misji w trakcie gry, powrót grupy do świata, przerwana gra, czuwanie w sieci, okno launchera, panel, głośność) sprawdzone testami, a nie na laptopach w klasie.</li>
+<li>NIEPOTWIERDZONE: przycisk „OTWÓRZ PYTHONA (IDLE)”, układ gry i IDLE przy rzutniku oraz 10 lekcji Pythona na Debianie nie były sprawdzone na laptopie (z internetem ani bez).</li>
+<li>NIEPOTWIERDZONE: strony Tajnych Akt i nazwa „Windows 57” / „Debian 57” nie były oglądane na laptopach.</li>
+<li>NIEPOTWIERDZONE: przejście z .56 na .57 bez czekania na klasę sprawdzone testami. Na prawdziwych laptopach Windows i Debian jeszcze nie, także na laptopach z Debianem ze starszym programem aktualizującym (z 17 listopada). Nie sprawdzono też przejścia w działającej sieci klasy. Laptopy z .55 powinny przejść same po około 15 minutach otwartego launchera bez gry, ale tego nie sprawdzono.</li>
+<li>NIEPOTWIERDZONE: gdy w klasie są laptopy z różnymi starszymi wersjami, przejście na .57 może się opóźnić do zamknięcia launcherów.</li>
+<li>Na Debianie po rozdaniu aktualizacji „Stan laptopów” pokazuje przy laptopach z Debianem „Nie przygotowano przełączenia” z dopiskiem technicznym. To nie jest błąd: nowa wersja włączy się po zamknięciu launchera albo przy następnym uruchomieniu.</li>
+<li>Zmiany systemowe na Debianie (pełne prawa bez hasła, nazwa na tapecie) nie dojdą samą aktualizacją launchera. Laptopy zainstalowane wcześniej dostaną je od administratora (zdalnie albo z pendrive&#39;a). Nowe instalacje .57 mają je od razu.</li>
+<li>Gdy gospodarz zamknie okno gry krzyżykiem zamiast „Zapisz i wyjdź”, uczniowie mogą czekać na zerwanie połączenia jak dawniej.</li>
+<li>Lucky Block: nagrody z lamami i jajami z nowszego Minecrafta nic nie dają (wcześniej dawały osły).</li>
+<li>Na Debianie dołączenie do grupy uruchamia Minecrafta od nowa, bez użycia gry czekającej w tle.</li>
+<li>Na Debianie, gdy uruchomienie gry w tle do gry w sieci trwa ponad 3 minuty, panel zgłasza błąd czasu. Gra ucznia działa dalej, ale nie wraca sama po odejściu gospodarza.</li>
+<li>Na Debianie nieudane pobranie aktualizacji od kolegi nie przechodzi samo na internet. Trzeba kliknąć „Aktualizuj” jeszcze raz albo poczekać do 15 minut.</li>
+<li>Na Debianie przy „Światach”, gdy działa inny Minecraft, obca gra może się zamknąć, a świat się nie uruchomi. Trzeba kliknąć jeszcze raz.</li>
+<li>Na Debianie tuż po „Graj bez misji” w trakcie misji może wejść aktualizacja i gra się nie uruchomi. Dane zostają, wystarczy kliknąć jeszcze raz.</li>
+<li>Na Debianie w niskim oknie karta misji jest przycięta. Zmiana grafiki zaczyna działać od następnego startu misji, launcher o to nie pyta.</li>
+<li>Na Debianie panel nie ma jeszcze „Przygotowania laptopów”.</li>
+</ul>
+</article>
 <article class="card release" id="v-9.7-complete56b">
 <!-- source: releases/9.7-complete56b.md -->
-<h2>Nienudno 9.7.0-complete.56 <span class="badge">najnowsza</span></h2>
+<h2>Nienudno 9.7.0-complete.56</h2>
 <p>Data wydania: listopad 2026. Do wspólnej gry w sieci wszystkie laptopy w klasie potrzebują .56.</p>
 <h3>Najważniejsze</h3>
 <ul>
@@ -1190,6 +1282,6 @@
 <p>Aktualizacja używa podpisanego kanału internetowego i pobiera brakujące pliki. Licznik weryfikacji lokalnych plików może obejmować całą instalację (~4.3 GB); nie jest to rozmiar nowego moda ani sam transfer internetowy.</p>
 </article>
 </main>
-<footer><div class="wrap">Nienudny Launcher Pro: strona z wersjami, listą zmian i instrukcją dla instruktorów. Strona nie używa ciasteczek, skryptów ani liczników odwiedzin. Stan kanału aktualizacji: 9.7.0-complete.56 (24 listopada 2026).</div></footer>
+<footer><div class="wrap">Nienudny Launcher Pro: strona z wersjami, listą zmian i instrukcją dla instruktorów. Strona nie używa ciasteczek, skryptów ani liczników odwiedzin. Stan kanału aktualizacji: Windows 57 / Debian 57 (2 grudnia 2026).</div></footer>
 </body>
 </html>
