@@ -1,17 +1,22 @@
 {
     "schemaVersion":  1,
-    "releaseId":  "9.7-complete57-c1",
-    "version":  "9.7.0-complete.57",
-    "publishedUtc":  "2026-12-02T01:00:47Z",
+    "releaseId":  "9.7-complete58-c3",
+    "version":  "9.7.0-complete.58",
+    "publishedUtc":  "2026-12-08T22:57:26Z",
     "highlights":  [
-                       "Kopia świata grupy: w czasie gry w sieci laptop gospodarza co około minutę wysyła kopię świata do jednego lub dwóch laptopów z grupy. Gdy laptop, na którym jest świat grupy, odpadnie, panel czeka na niego minutę. Potem laptop z kopią przejmuje świat, razem z postacią poprzedniego gospodarza i programami żółwi ComputerCraft. Grupa nie zaczyna od nowa. Gdy kopii jeszcze nie ma, grupa dostaje świeży świat.",
-                       "Aktualizacje nie czekają już na całą klasę. Pobrana nowa wersja włącza się przy następnym uruchomieniu launchera, nigdy w trakcie gry. Nie trzeba jej zwalniać w panelu.",
-                       "Prosta nazwa wersji: launcher pokazuje „Windows 57” albo „Debian 57” w ustawieniach, na ekranie aktualizacji (także przy pobieraniu od kolegi) i w „Co nowego”.",
-                       "Płynne wejście do misji: lot przez portal po kliknięciu misji prawie się nie zacina. Na T430s z Debianem najdłuższe zatrzymanie obrazu przy wejściu spadło z kilku sekund do poniżej 0,1 sekundy. Zwykła gra działa tak płynnie jak dotąd.",
-                       "Launcher na Debianie dogania Windows: zmiana misji w trakcie gry, panel prowadzącego jak w Windows i okno, które mieści się na małym ekranie i na rzutniku."
+                       "Windows ma ten sam launcher co Debian (wygląd i obsługa).",
+                       "Misje włączają się szybciej; czekający w tle Minecraft przyjmuje inną misję bez ponownego startu.",
+                       "Zamknięcie okna (X) tylko je chowa.",
+                       "Czułość myszy jest jednorazowo mniejsza o 30%; można ją potem zmienić jak dotąd.",
+                       "Zapisane światy starych portów na Windows są usuwane przy przejściu na tę wersję.",
+                       "Uproszczony panel prowadzącego i ekran dziecka.",
+                       "Zablokowany laptop odblokowuje się sam po restarcie launchera albo po 10 minutach bez prowadzącego.",
+                       "Filmy na start misji w nowej wersji i głośniej.",
+                       "Nowe gadżety i ruchy (rzut: V, przytulenie: B).",
+                       "Poprawki shaderów: światło w ręce, zwierzęta i cząsteczki, detale powierzchni."
                    ],
     "displayVersion":  {
-                           "windows":  "Windows 57",
-                           "debian":  "Debian 57"
+                           "windows":  "Windows 58",
+                           "debian":  "Debian 58"
                        }
 }
