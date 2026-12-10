@@ -1,22 +1,15 @@
 {
     "schemaVersion":  1,
-    "releaseId":  "9.7-complete58-c3",
-    "version":  "9.7.0-complete.58",
-    "publishedUtc":  "2026-12-08T22:57:26Z",
+    "releaseId":  "9.7-complete59-c1",
+    "version":  "9.7.0-complete.59",
+    "publishedUtc":  "2026-12-10T12:24:17Z",
     "highlights":  [
-                       "Windows ma ten sam launcher co Debian (wygląd i obsługa).",
-                       "Misje włączają się szybciej; czekający w tle Minecraft przyjmuje inną misję bez ponownego startu.",
-                       "Zamknięcie okna (X) tylko je chowa.",
-                       "Czułość myszy jest jednorazowo mniejsza o 30%; można ją potem zmienić jak dotąd.",
-                       "Zapisane światy starych portów na Windows są usuwane przy przejściu na tę wersję.",
-                       "Uproszczony panel prowadzącego i ekran dziecka.",
-                       "Zablokowany laptop odblokowuje się sam po restarcie launchera albo po 10 minutach bez prowadzącego.",
-                       "Filmy na start misji w nowej wersji i głośniej.",
-                       "Nowe gadżety i ruchy (rzut: V, przytulenie: B).",
-                       "Poprawki shaderów: światło w ręce, zwierzęta i cząsteczki, detale powierzchni."
+                       "Przywrócona animacja portalu przy przejściu; nakładkę można zamknąć bez zamykania gry.",
+                       "Poprawki do ponownego połączenia i przechodzenia między światami bez ponownego uruchamiania gry.",
+                       "Poprawki obsługi panelu prowadzącego, powrotu do gry i skrótów w wariancie Mario."
                    ],
     "displayVersion":  {
-                           "windows":  "Windows 58",
-                           "debian":  "Debian 58"
+                           "windows":  "Windows 59",
+                           "debian":  "Debian 59"
                        }
 }
