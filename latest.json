@@ -1,14 +1,42 @@
 {
     "schemaVersion":  1,
-    "releaseId":  "9.7-complete61-c2",
-    "version":  "9.7.0-complete.61",
-    "publishedUtc":  "2026-12-14T20:59:47Z",
+    "releaseId":  "9.7-complete62-c5",
+    "version":  "9.7.0-complete.62",
+    "publishedUtc":  "2026-12-16T23:24:30Z",
     "highlights":  [
-                       "Każdy gracz widzi skiny pozostałych osób także na laptopach z ograniczoną pamięcią.",
-                       "Dopóki gracz nie poda imienia, nad postacią i na liście Tab widać numer Agenta z panelu. Po wpisaniu imienia gra pokazuje imię."
+                       "Przy ponownym wejściu do tego samego gospodarza launcher rozpoznaje działający świat. Szybkie powtórzenie tego samego przeciągnięcia nie rozpoczyna drugiego przenoszenia rzeczy.",
+                       "Przy wejściu do innej misji nowy gość otrzymuje jej zestaw i zachowuje swoje rzeczy. Przy równoczesnym wejściu kilku osób gra pamięta, komu przenosi ekwipunek. Po nieudanym imporcie nowy gość z pustym plecakiem może otrzymać zestaw misji.",
+                       "Wprowadziliśmy poprawkę wczytywania terenu w Jurassic. Wymaga jeszcze sprawdzenia w grze.",
+                       "Panel sprawdza docelową misję przed zamknięciem działającej gry. Dotyczy to także przejść między zwykłą misją, Pythonem i misją z innymi modami.",
+                       "Po krótkiej przerwie Wi-Fi launcher sprawdza, czy gracz nadal należy do tej samej grupy. Przy ponownym wejściu uwzględnia bieżącą misję gospodarza.",
+                       "Gdy przeciągasz dwoje dzieci kolejno do tego samego ucznia, oboje trafiają do wspólnego świata. Każde zabiera własny ekwipunek.",
+                       "Hands Up obejmuje ekran launchera. Przytrzymanie skrótu nie powinno wysłać kilku poleceń.",
+                       "W ustawieniach i w panelu jest opcja sprawdzenia aktualizacji. W Windows poprawiliśmy rozpoznawanie edytora Pythona.",
+                       "Launcher rozróżnia rozpoczętą grę i przygotowaną kopię. Informuje o przywróceniu zapisu po uszkodzeniu. Starsze odłożone kopie przechowuje jako archiwa.",
+                       "Przy zmianie misji Windows może przez chwilę blokować plik sesji. Launcher ponawia jego zapis, a przy wycofaniu zmiany przywraca oba opisy misji.",
+                       "Premium sprawdza, czy wystarczy pamięci na daleki teren. Jeśli obliczenia są za duże, pomija daleki teren na tej mapie. Pozostałe ustawienia grafiki pozostają bez zmian.",
+                       "Jurassic ma osobny opis modów dla panelu. Poprawiliśmy także odczyt skina i peleryny, obsługę manekina, kolory ozdób, sposób rysowania wybranych bloków i przywoływanie grupy gwizdkiem.",
+                       "Zmiana odradzania uwzględnia punkt startu misji, między innymi w Tsunami, oraz istniejące łóżka i zapisany powrót.",
+                       "Po nagłej awarii hosta pierwsza próba przejęcia następuje po około minucie. Cel pięciu sekund pozostaje otwarty. Bez potwierdzonej kopii może ruszyć świeża misja.",
+                       "Na dużych mapach, w tym Jurassic i A1-27, zasięg widoku może być mniejszy. Przy małej ilości wolnej pamięci ograniczenie może objąć też inne mapy.",
+                       "Jurassic pozostaje misją lokalną. Odrębny opis modów nie dodaje gry grupowej.",
+                       "Do sprawdzenia pozostaje powrót do schowanego okna przez drugie kliknięcie ikony. Nie potwierdziliśmy otwarcia launchera w dwie sekundy po aktualizacji w tle.",
+                       "Po korekcie zegara na laptopie panel powinien od razu móc odblokować grę. Podczas ładowania Hands Up zasłania tunel.",
+                       "Przy pierwszym wejściu do misji gość otrzymuje jej zestaw startowy. Panel rozróżnia przeniesienie własnego ekwipunku. Użyj .62 na wszystkich stanowiskach.",
+                       "Instruktor może wyjść ze świata ucznia do własnej misji bez automatycznego powrotu do wcześniejszej grupy.",
+                       "Po zakończeniu sesji gościa launcher usuwa bieżącą kopię gry, jeśli nie ma w niej zapisów, zrzutów, kopii ani raportów awarii. Stare foldery pozostają.",
+                       "Gdy gra ucznia zakończy się awarią, automatyczny powrót szuka zapisu tej samej misji zleconej z tego samego panelu w ramach tego samego polecenia. Nowe polecenie „▶” rozpoczyna świeżą misję.",
+                       "Jeśli uczeń już dotarł do właściwej misji, spóźniona próba wejścia nie powinna zostawiać czerwonego ostrzeżenia.",
+                       "Gdy dostępna jest działająca edycja lekcji 30, na liście A1 znajduje się tylko jedna taka pozycja.",
+                       "Po przeciągnięciu gracza do misji ucznia panel łączy gospodarza i gości w grupę po potwierdzonym wejściu. Pobierana kopia świata jest chroniona do końca przesyłania albo rozłączenia.",
+                       "Gdy lista misji jeszcze się wczytuje, panel może ponowić polecenie. Przy przenoszeniu pokazuje imię wybranej osoby.",
+                       "Poprawiliśmy przejścia po Tiarze, powrót do gry po zmianie świata, rozłączenie z grupą i przenoszenie ekwipunku. Przy starcie Tsunami gospodarz przygotowuje teren wokół odrodzenia.",
+                       "Film może grać bez dźwięku, gdy laptop nie potrafi go odtworzyć. Panel pokazuje ostrzeżenie.",
+                       "Poprawiliśmy ustawianie okien Pythona, czcionkę, tło po grze, grafikę po zmianie zegara oraz komunikaty i instrukcję aktualizacji.",
+                       "W programach robota z klocków pętla bez ruchu robi przerwę 0,16 s."
                    ],
     "displayVersion":  {
-                           "windows":  "Windows 61",
-                           "debian":  "Debian 61"
+                           "windows":  "Windows 62",
+                           "debian":  "Debian 62"
                        }
 }
