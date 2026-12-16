@@ -14,31 +14,51 @@
 <main class="wrap">
 <section class="card hero">
   <h1>Nienudny Launcher Pro</h1>
-  <p class="version">Aktualna wersja: <strong>Windows 60 / Debian 60</strong> (wydanie z 14 grudnia 2026)</p>
-  <a class="download" href="https://da.gd/nienudno">Pobierz Nienudno</a>
-  <p class="small">Ten sam plik instaluje Nienudno na nowym laptopie, aktualizuje starszą wersję i naprawia instalację.<br>Pobierany plik: <code>Napraw-aktualizacje.exe</code>, ok. 100 MB.</p>
+  <p class="version">Aktualna wersja: <strong>Windows 61 / Debian 61</strong> (wydanie z 14 grudnia 2026)</p>
+  <h2>Wybierz system laptopa</h2>
+  <div class="systems">
+    <div>
+      <a class="download" href="https://da.gd/nienudno">Pobierz na Windows</a>
+      <p>Instalacja, naprawa lub aktualizacja</p>
+      <p class="small"><code>Napraw-aktualizacje.exe</code></p>
+      <a href="#windows">Instrukcja dla Windows</a>
+    </div>
+    <div>
+      <a class="download" href="nienudno-linux.sh" download="nienudno-linux.sh" aria-describedby="linux-hint">Pobierz na Linux</a>
+      <p id="linux-hint">Aktualizacja Debiana Nienudno</p>
+      <p class="small"><code>nienudno-linux.sh</code></p>
+      <a href="#linux">Jak uruchomić plik .sh?</a>
+    </div>
+  </div>
+  <p class="small">Przed aktualizacją zapisz grę i zamknij Minecrafta oraz launcher.</p>
+</section>
+
+<section class="card" id="linux">
+  <h2>Linux · Debian Nienudno</h2>
+  <p>Masz starsze wydanie, np. 55? Pobierz plik dla Linuksa na laptopie, na którym jest już Nienudno. Plik uruchomi wbudowany aktualizator, który sprawdza podpis wydania.</p>
+  <ol class="steps">
+    <li>W folderze <strong>Pobrane</strong> kliknij prawym przyciskiem w puste miejsce i wybierz <strong>Otwórz terminal tutaj</strong>.</li>
+    <li>Wpisz <code>sh nienudno-linux.sh</code> i naciśnij Enter. Poczekaj na komunikat o aktywnym wydaniu.</li>
+    <li>Otwórz launcher zwykłym skrótem. W ustawieniach sprawdź numer wersji.</li>
+  </ol>
+  <div class="note"><strong>Aktualizacja czeka na klasę?</strong> Sprawdź gotowość grupy w panelu prowadzącego i wybierz „Zwolnij dla klasy”, jeśli panel pokazuje tę opcję.</div>
+  <p class="small">Na nowym laptopie bez Debiana Nienudno użyj instalatora USB Nienudno. Plik .exe działa tylko w Windows.</p>
 </section>
 
 <section class="card">
-  <h2>Nowości w wersji Windows 60 / Debian 60</h2>
+  <h2>Nowości w wersji Windows 61 / Debian 61</h2>
   <ul class="highlights">
-    <li>Przed wspólną grą zaktualizuj wszystkie laptopy w grupie. Wersje .59 i .60 mają różne zestawy modów.</li>
-    <li>Panel dowódcy uwzględnia ostatni szybki wybór trybu gry dla każdego dziecka. Przy zmianie misji nie podstawia filmu z poprzedniej lekcji.</li>
-    <li>Poprawiliśmy przechodzenie między światami i ponowne dołączanie po zerwaniu połączenia. Przy nagłej utracie hosta sprawdź stan świata w panelu. Nowa kopia nie otworzy się samoczynnie.</li>
-    <li>Wczytywanie misji wykorzystuje ponownie sprawdzone dane terenu. Przy zmianie świata launcher dokładniej sprawdza, czy teren jest już widoczny.</li>
-    <li>Dziennik zadań zachowuje skrót L. Uzupełniliśmy polskie nazwy przedmiotów i poprawiliśmy podpisy w oknach postaci.</li>
-    <li>Przy utracie połączenia z grą Python wyświetla wskazówkę i nie wysyła ponownie ostatniego polecenia.</li>
+    <li>Każdy gracz widzi skiny pozostałych osób także na laptopach z ograniczoną pamięcią.</li>
+    <li>Dopóki gracz nie poda imienia, nad postacią i na liście Tab widać numer Agenta z panelu. Po wpisaniu imienia gra pokazuje imię.</li>
   </ul>
   <p><a href="wersje.html">Wszystkie wersje i pełna lista zmian</a></p>
 </section>
 
-<section class="card">
-  <h2>Co się stanie po kliknięciu „Pobierz”</h2>
+<section class="card" id="windows">
+  <h2>Windows · instalacja i aktualizacja</h2>
   <div class="note">Przed uruchomieniem zapisz i zamknij grę oraz launcher. Zapisane światy zostają na laptopie.</div>
   <ol class="steps">
-    <!-- TODO(sprawdzić na laptopie): dokładna treść ostrzeżenia Edge o rzadko pobieranym pliku. -->
-    <li><strong>Przeglądarka pobierze plik <code>Napraw-aktualizacje.exe</code>.</strong> Jeśli Edge napisze, że plik nie jest często pobierany, kliknij <strong>„…”</strong> przy pliku, a potem <strong>„Zachowaj”</strong>.</li>
-    <li><strong>Uruchom pobrany plik.</strong> Windows może pokazać niebieskie okno „System Windows ochronił ten komputer”. Kliknij <strong>„Więcej informacji”</strong>, a potem <strong>„Uruchom mimo to”</strong>. To ostrzeżenie pojawia się, bo program nie ma jeszcze certyfikatu wydawcy.</li>
+    <li>Otwórz pobrany plik <code>Napraw-aktualizacje.exe</code>. Jeśli system zablokuje uruchomienie, skontaktuj się z koordynatorem.</li>
     <li><strong>Otworzy się okno „Nienudno — naprawa aktualizacji”.</strong> Pokazuje najnowszą wersję, wersję na tym laptopie i listę nowości. Kliknij <strong>„Napraw i zaktualizuj”</strong>.</li>
     <li><strong>Zgoda Windows.</strong> Przy pierwszym przygotowaniu sieci klasy Windows raz zapyta o zgodę administratora. Kliknij <strong>„Tak”</strong>. Bez tej zgody gra i tak się zaktualizuje, ale laptop nie będzie gotowy do pracy w sieci klasy.</li>
     <li><strong>Gotowe.</strong> Okno pokaże komunikat „Gotowe”. Od teraz uruchamiaj Nienudno skrótem <strong>„Nienudny Launcher Pro”</strong> na pulpicie.</li>
@@ -46,7 +66,7 @@
 </section>
 
 <section class="card">
-  <h2>Ile to trwa</h2>
+  <h2>Ile trwa instalacja w Windows</h2>
   <!-- TODO(zmierzyć): czasy poniżej to szacunki, nie pomiary. -->
   <ul>
     <li><strong>Laptop, na którym jest już Nienudno:</strong> zwykle kilka minut. Program pobiera tylko zmienione pliki.</li>
@@ -60,6 +80,6 @@
   <p>Jak uruchomić launcher, jak zaktualizować całą klasę przez Wi-Fi i co zrobić, gdy pojawi się komunikat o niezgodnej instalacji: <a href="instrukcja.html">instrukcja dla instruktora</a>.</p>
 </section>
 </main>
-<footer><div class="wrap">Nienudny Launcher Pro: strona z wersjami, listą zmian i instrukcją dla instruktorów. Strona nie używa ciasteczek, skryptów ani liczników odwiedzin. Stan kanału aktualizacji: Windows 60 / Debian 60 (14 grudnia 2026).</div></footer>
+<footer><div class="wrap">Nienudny Launcher Pro: strona z wersjami, listą zmian i instrukcją dla instruktorów. Strona nie używa ciasteczek, skryptów ani liczników odwiedzin. Stan kanału aktualizacji: Windows 61 / Debian 61 (14 grudnia 2026).</div></footer>
 </body>
 </html>
