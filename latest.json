@@ -1,22 +1,22 @@
 {
-    "schemaVersion": 1,
-    "releaseId": "9.7-complete62-c5",
-    "version": "9.7.0-complete.62",
-    "publishedUtc": "2026-12-16T23:24:30Z",
-    "highlights": [
-        "Przed wspólną grą zaktualizuj wszystkie laptopy w grupie. Wersje 61 i 62 mają różne zestawy modów.",
-        "Uczeń przeciągnięty do świata kolegi zachowuje swoje rzeczy i dostaje zestaw nowej misji. Działa to także wtedy, gdy w grupie jest kilku gości.",
-        "Gdy laptop gospodarza nagle zniknie, grupa sama wraca do ostatniej kopii świata. Trwa to zwykle 2–3 minuty. W pierwszych minutach misji kopii może jeszcze nie być, wtedy misja zaczyna się od początku.",
-        "Misję można zmieniać z panelu między zwykłymi lekcjami, Pythonem, Mario i Jurassic. Nie trzeba podchodzić do laptopa ucznia.",
-        "„Ręce w górę” (Hands Up) zasłania też ekran launchera i wczytywanie misji. Dłuższe przytrzymanie skrótu włącza je tylko raz.",
-        "Po śmierci uczeń wraca na start misji albo do swojego łóżka.",
-        "Lekcja 30 (Jurassic) jest na liście A1 tylko raz.",
-        "Wskazówka: jeśli przeciągniesz dwoje uczniów naraz i jedno zostanie na starcie misji, przeciągnij je jeszcze raz.",
-        "Wskazówka: jeśli napis na dole panelu się nie zmienia, schowaj panel i otwórz go ponownie skrótem Ctrl+Shift+D.",
-        "Wskazówka: jeśli po lekcji Pythona edytor zasłania przycisk GRAJ, kliknij okno launchera."
-    ],
-    "displayVersion": {
-        "windows": "Windows 62",
-        "debian": "Debian 62"
-    }
+    "schemaVersion":  1,
+    "releaseId":  "9.7-complete63-c1",
+    "version":  "9.7.0-complete.63",
+    "publishedUtc":  "2026-12-31T09:06:32Z",
+    "highlights":  [
+                       "Konie, osły i muły wyglądają znowu normalnie.",
+                       "Gra działa płynniej w dużych misjach: rzeczy schowane za ścianami nie są już rysowane.",
+                       "Obraz nie zmienia już co chwilę jakości w trakcie gry.",
+                       "Napisy, pasek i ekwipunek są ostre na ekranach FullHD, także na słabszych laptopach.",
+                       "Nowa lista misji: kolorowe obrazki przy każdej misji i postać dziecka na plakacie.",
+                       "Nowy ekran przejścia: obrazek misji, postać dziecka i zdanie po angielsku z lekcji. Spacja daje skok.",
+                       "Po „Wejdź” i po awarii gry uczeń wraca do swojej misji z tym, co zbudował.",
+                       "Gdy gra gospodarza się zamknie, gościom nie zamyka się Minecraft: czekają, aż świat wróci.",
+                       "Długie Hands Up na początku misji nie zostawia już dziecka w menu gry.",
+                       "Uszkodzony plik nie blokuje już aktualizacji: launcher pobiera go jeszcze raz."
+                   ],
+    "displayVersion":  {
+                           "windows":  "Windows 63",
+                           "debian":  "Debian 63"
+                       }
 }
